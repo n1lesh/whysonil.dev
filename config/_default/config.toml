@@ -1,0 +1,31 @@
+baseURL = 'https://whysonil.dev'
+theme = 'congo'
+
+enableRobotsTXT = true
+# googleAnalytics = 'G-XXXXXXXXXX'  # Update to GA4
+
+mainSections = ['posts']
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[sitemap]
+  changefreq = 'weekly'
+  filename = 'sitemap.xml'
+  priority = 0.5
+
+[markup]
+  [markup.highlight]
+    style = "monokai"
+    lineNos = false
+    lineNumbersInTable = false
+    noClasses = true
+    codeFences = true
+    guessSyntax = true
+    anchorLineNos = false
+    hl_Lines = ""
+    hl_inline = false
+    tabWidth = 4
+
+  [markup.goldmark.renderer]
+    unsafe = true

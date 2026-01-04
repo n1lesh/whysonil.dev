@@ -1,0 +1,22 @@
+languageCode = "en"
+languageName = "English"
+weight = 1
+title = "whysonil.dev"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  # logo = "img/logo.jpg"
+  # secondaryLogo = "img/secondary-logo.jpg"
+  # description = "My awesome website"
+  # copyright = "Copy, _right?_ :thinking_face:"
+
+[params.author]
+  name = "WhySoNil"
+  # image = "img/author.jpg"  # Add your author image here
+  headline = "Software Engineer"
+  bio = "Building distributed systems with Go 🐹"
+  links = []
+

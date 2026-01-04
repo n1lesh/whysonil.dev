@@ -1,0 +1,14 @@
+{{ if .Site.Params.homepage.showRecent | default false }}
+  {{ $recentLimit := .Site.Params.homepage.recentLimit | default 5 }}
+  {{ $recent := where site.RegularPages "Type" "in" site.Params.mainSections | first $recentLimit }}
+  {{ with $recent }}
+    <section class="mt-10">
+      <h2 class="mb-6 text-2xl font-bold text-neutral-800 dark:text-neutral-100">Recent Posts</h2>
+      <div>
+        {{ range . }}
+          {{ partial "article-link.html" . }}
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+{{ end }}
